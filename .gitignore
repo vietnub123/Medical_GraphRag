@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+.venv/
+venv/
+
+# Secrets
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tool caches
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local/private datasets
+datasets/private/
+datasets/raw/
+datasets/generated/
+
+# Build
+build/
+dist/
+*.egg-info/
