@@ -1,13 +1,13 @@
 def test_core_packages_import():
-    import src
-    import src.agents
-    import src.api
-    import src.common
-    import src.config
-    import src.evidence
-    import src.extraction
-    import src.graph
-    import src.ingestion
-    import src.medical_tools
-    import src.retrieval
-    import src.ui
+    #import src
+    import agents
+    import api
+    import common
+    import config
+    import evidence
+    import extraction
+    import graph
+    import ingestion
+    import medical_tools
+    import retrieval
+    import ui

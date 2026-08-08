@@ -1,4 +1,4 @@
-from src.config.settings import settings
+from config.settings import settings
 
 
 def test_configuration_loads():

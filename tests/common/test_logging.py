@@ -1,7 +1,6 @@
 import logging
 
-from src.common.logging import get_logger
-
+from common.logging import get_logger
 
 def test_logger_creation():
     logger = get_logger("test")

@@ -1,0 +1,104 @@
+{
+  "dataset_name": "medical_tools_ground_truth",
+  "version": "1.0.0",
+  "description": "Independent ground-truth cases for deterministic Phase A medical tools.",
+  "cases": [
+    {
+      "id": "bmi_001",
+      "tool": "bmi",
+      "inputs": {
+        "weight_kg": 70.0,
+        "height_cm": 175.0
+      },
+      "expected": {
+        "value": 22.857142857142858,
+        "unit": "kg/m^2"
+      },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "bmi_002",
+      "tool": "bmi",
+      "inputs": {
+        "weight_kg": 50.0,
+        "height_cm": 160.0
+      },
+      "expected": {
+        "value": 19.53125,
+        "unit": "kg/m^2"
+      },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "bsa_001",
+      "tool": "bsa",
+      "inputs": {
+        "weight_kg": 70.0,
+        "height_cm": 175.0
+      },
+      "expected": {
+        "value": 1.8446619684315546,
+        "unit": "m^2"
+      },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "bsa_002",
+      "tool": "bsa",
+      "inputs": {
+        "weight_kg": 50.0,
+        "height_cm": 160.0
+      },
+      "expected": {
+        "value": 1.4907119849998598,
+        "unit": "m^2"
+      },
+      "tolerance": 1e-9
+    }
+  ],
+  "invalid_cases": [
+  {
+    "id": "bmi_invalid_001",
+    "tool": "bmi",
+    "inputs": {
+      "weight_kg": 70.0,
+      "height_m": 0.0
+    },
+    "expected_error": "validation"
+  },
+  {
+    "id": "bmi_invalid_002",
+    "tool": "bmi",
+    "inputs": {
+      "weight_kg": -70.0,
+      "height_m": 1.75
+    },
+    "expected_error": "validation"
+  },
+  {
+    "id": "bsa_invalid_001",
+    "tool": "bsa",
+    "inputs": {
+      "weight_kg": 70.0,
+      "height_cm": 0.0
+    },
+    "expected_error": "validation"
+  },
+  {
+    "id": "bsa_invalid_002",
+    "tool": "bsa",
+    "inputs": {
+      "weight_kg": -70.0,
+      "height_cm": 175.0
+    },
+    "expected_error": "validation"
+  }
+]
+
+
+
+
+
+}
+
+
